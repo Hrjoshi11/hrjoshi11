@@ -26,15 +26,15 @@ Nine years supporting enterprise healthcare infrastructure across Windows Server
 
 ## Selected work
 
-**AI-assisted automation repository** — PowerShell, SQL, and KQL scripts covering certificate lifecycle, Parallels RAS admin, Windows Server housekeeping, and operational reporting. Reduced recurring manual effort by approximately 90%.
+**AI-assisted automation repository** - PowerShell, SQL, and KQL scripts covering certificate lifecycle, Parallels RAS admin, Windows Server housekeeping, and operational reporting. Reduced recurring manual effort by approximately 90%.
 
-**VEHR and VPM diagnostic automation** — Self-diagnosing scripts for Veradigm's healthcare application stack that surface the root cause before an engineer has to start digging.
+**VEHR and VPM diagnostic automation** - Self-diagnosing scripts for Veradigm's healthcare application stack that surface the root cause before an engineer has to start digging.
 
-**Certificate lifecycle program** — Audited 4,205 servers, removed 146,450 expired certificates, and sustained zero cert-related outages across cloud and on-premises healthcare environments.
+**Certificate lifecycle program** - Audited 4,205 servers, removed 146,450 expired certificates, and sustained zero cert-related outages across cloud and on-premises healthcare environments.
 
-**RD to Parallels RAS migration** — Published Azure RD Web applications from RD Gateway servers to Parallels RAS farms and delivered the RD Session Host decommissioning project on schedule.
+**RD to Parallels RAS migration** - Published Azure RD Web applications from RD Gateway servers to Parallels RAS farms and delivered the RD Session Host decommissioning project on schedule.
 
-**Confluence runbook library** — Migrated operational documentation from OneNote to Confluence and maintained a growing runbook set covering FHIR, Unity, OSA, STS, and wildcard certificate renewals.
+**Confluence runbook library** - Migrated operational documentation from OneNote to Confluence and maintained a growing runbook set covering FHIR, Unity, OSA, STS, and wildcard certificate renewals.
 
 ---
 
@@ -69,4 +69,4 @@ Nine years supporting enterprise healthcare infrastructure across Windows Server
 
 ---
 
-*B.Tech, Computer Science & Engineering — S.S. College of Engineering, Udaipur · Rajasthan Technical University*
+*B.Tech, Computer Science & Engineering - S.S. College of Engineering, Udaipur · Rajasthan Technical University*
